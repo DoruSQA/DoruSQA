@@ -56,7 +56,6 @@
 ![Playwright](https://img.shields.io/badge/-Playwright-000?\&logo=playwright)
 ![TestNG](https://img.shields.io/badge/-TestNG-000?\&logo=testng)
 ![REST Assured](https://img.shields.io/badge/-REST%20Assured-000?\&logo=java)
-<!--![.NET](https://img.shields.io/badge/-.NET-000?&logo=dotnet&logoColor=white)-->
 ![NUnit](https://img.shields.io/badge/-NUnit-000?&logo=nunit&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-000?\&logo=postman)
 ![k6](https://img.shields.io/badge/-k6-000?\&logo=k6)
