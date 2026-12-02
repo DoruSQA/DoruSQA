@@ -109,6 +109,6 @@
 
 ### 🕵️ Guiding Philosophy  
 
-> "Assume **nothing.** Verify **everything.**"
+> "Assume **nothing.** Verify **everything.**" 
 
 ---
