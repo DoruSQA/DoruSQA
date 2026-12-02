@@ -53,8 +53,6 @@
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000?\&logo=javascript)
 ![Selenium](https://img.shields.io/badge/-Selenium-000?\&logo=selenium)
 ![Playwright](https://img.shields.io/badge/-Playwright-000?\&logo=playwright)
-![Playwright](https://img.shields.io/badge/-Playwright-000?logo=playwright&logoColor=white)
-![Playwright](https://img.shields.io/badge/-Playwright-000?logo=microsoft&logoColor=white)
 ![TestNG](https://img.shields.io/badge/-TestNG-000?\&logo=testng)
 ![REST Assured](https://img.shields.io/badge/-REST%20Assured-000?\&logo=java)
 ![Jira Xray](https://img.shields.io/badge/-Jira%20Xray-000?logo=jira&logoColor=white)
