@@ -43,8 +43,9 @@
 	<br>-->
   - 🎯  Continuously learning and improving my QA Automation skill set.
 </𝚙>
-<!--### 🛠️ Teck Stack-->
+
 ---
+
 <!--
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Skills" width="24" height="24" /> Tech Stack
 
@@ -71,6 +72,7 @@
 ![Redis](https://img.shields.io/badge/-Redis-000?&logo=redis&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/-Apache%20Kafka-000?&logo=apachekafka&logoColor=white)
 ---
+
 
 -->
 
