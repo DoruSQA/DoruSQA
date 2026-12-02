@@ -85,7 +85,7 @@
 ![Appium](https://img.shields.io/badge/-Appium-000?logo=appium&logoColor=white)
 ![WinAppDriver](https://img.shields.io/badge/-WinAppDriver-000?logo=windows&logoColor=white)
 
-####API Testing: ![REST Assured](https://img.shields.io/badge/-REST%20Assured-000?logo=java) ![Postman](https://img.shields.io/badge/-Postman-000?logo=postman)
+#### API Testing: ![REST Assured](https://img.shields.io/badge/-REST%20Assured-000?logo=java) ![Postman](https://img.shields.io/badge/-Postman-000?logo=postman)
 
 **Test Frameworks:**  
 ![TestNG](https://img.shields.io/badge/-TestNG-000?logo=testng)
