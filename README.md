@@ -46,18 +46,17 @@
 
 ---
 
-<!--
+
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Skills" width="24" height="24" /> Tech Stack
+<!--### 🛠️ Teck Stack-->
 
 ![Java](https://img.shields.io/badge/-Java-000?\&logo=openjdk\&logoColor=white)  
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000?\&logo=javascript)
-![Python](https://img.shields.io/badge/-Python-000?\&logo=python)
 ![Selenium](https://img.shields.io/badge/-Selenium-000?\&logo=selenium)
 ![Playwright](https://img.shields.io/badge/-Playwright-000?\&logo=playwright)
 ![TestNG](https://img.shields.io/badge/-TestNG-000?\&logo=testng)
-![pytest](https://img.shields.io/badge/-pytest-000?\&logo=pytest)
 ![REST Assured](https://img.shields.io/badge/-REST%20Assured-000?\&logo=java)
-![.NET](https://img.shields.io/badge/-.NET-000?&logo=dotnet&logoColor=white)
+<!--![.NET](https://img.shields.io/badge/-.NET-000?&logo=dotnet&logoColor=white)-->
 ![NUnit](https://img.shields.io/badge/-NUnit-000?&logo=nunit&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-000?\&logo=postman)
 ![k6](https://img.shields.io/badge/-k6-000?\&logo=k6)
@@ -71,11 +70,10 @@
 ![JUnit 5](https://img.shields.io/badge/-JUnit%205-000?&logo=junit5&logoColor=white)
 ![Redis](https://img.shields.io/badge/-Redis-000?&logo=redis&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/-Apache%20Kafka-000?&logo=apachekafka&logoColor=white)
+![Jira Xray](https://img.shields.io/badge/-Jira%20Xray-000?logo=jira&logoColor=white)
 ---
 
-
--->
-
+<!--
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Skills" width="24" height="24" /> Tech Stack
 
 **Programming Languages:** ![Java](https://img.shields.io/badge/-Java-000?logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-000?logo=javascript) ![Python](https://img.shields.io/badge/-Python-000?logo=python)
@@ -98,6 +96,7 @@
 
 ---
 
+-->
 
 <!--
 ### ⚡ GitHub Stats 
