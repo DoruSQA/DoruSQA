@@ -75,7 +75,7 @@
 
 
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Skills" width="24" height="24" /> Tech Stack
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Skills" width="24" height="24" /> Tech Stack
 
 **Programming Languages:** ![Java](https://img.shields.io/badge/-Java-000?logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-000?logo=javascript) ![Python](https://img.shields.io/badge/-Python-000?logo=python)
 
@@ -85,9 +85,7 @@
 ![Appium](https://img.shields.io/badge/-Appium-000?logo=appium&logoColor=white)
 ![WinAppDriver](https://img.shields.io/badge/-WinAppDriver-000?logo=windows&logoColor=white)
 
-**API Testing:**  
-![REST Assured](https://img.shields.io/badge/-REST%20Assured-000?logo=java)
-![Postman](https://img.shields.io/badge/-Postman-000?logo=postman)
+####API Testing: ![REST Assured](https://img.shields.io/badge/-REST%20Assured-000?logo=java) ![Postman](https://img.shields.io/badge/-Postman-000?logo=postman)
 
 **Test Frameworks:**  
 ![TestNG](https://img.shields.io/badge/-TestNG-000?logo=testng)
