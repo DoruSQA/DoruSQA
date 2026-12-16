@@ -71,19 +71,18 @@
 ![Apache Kafka](https://img.shields.io/badge/-Apache%20Kafka-000?&logo=apachekafka&logoColor=white)
 
 ---
-<!--
+
 ### 📊 GitHub Stats 2 
 
 </p>
-
 <p align="center">
   <img height="150em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52" alt="Most Used Languages"/>
-  <img height="150em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52" alt="GitHub Stats"/>
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=DoruSQA&show_icons=true&hide_border=true&count_private=true&rank_icon=github&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&cache_seconds=21600" alt="GitHub Stats"/>
+ <!-- <img height="150em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52" alt="GitHub Stats"/>-->
   <img height="150em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52" alt="Profile Details"/>
 </p>
 
 ---
--->
 
 ### 🕵️ Guiding Philosophy  
 
