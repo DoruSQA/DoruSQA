@@ -81,6 +81,32 @@
 </p>
 -->
 
+
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  A snapshot of my GitHub activity and development journey.
+</p>
+
+<p align="center">
+  <img height="150em"
+       src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52"
+       alt="Most Used Languages"/>
+
+  <img height="150em"
+       src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52"
+       alt="GitHub Stats"/>
+
+  <img height="150em"
+       src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52"
+       alt="Profile Details"/>
+</p>
+
+<hr>
+
+---
+
 ### 🕵️ Guiding Philosophy  
 
 > "Assume **nothing.** Verify **everything.**"
