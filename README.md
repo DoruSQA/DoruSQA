@@ -69,19 +69,21 @@
 ![WinAppDriver](https://img.shields.io/badge/-WinAppDriver-000?&logo=windows&logoColor=white)
 ![Redis](https://img.shields.io/badge/-Redis-000?&logo=redis&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/-Apache%20Kafka-000?&logo=apachekafka&logoColor=white)
+
 ---
 
-<!--
-### ⚡ GitHub Stats 
+### ⚡ GitHub Stats 1 
 <br>
 
 <p align="left">
   <a href="https://github.com/DoruSQA"><img width="390" src="https://github-readme-stats.vercel.app/api?username=DoruSQA&show_icons=true&theme=tokyonight&hide_border=true" /></a>
   <a href="https://github.com/DoruSQA"><img width="390" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DoruSQA&layout=compact&theme=tokyonight&hide_border=true" /></a>
 </p>
--->
 
-### 📊 GitHub Stats 
+---
+
+
+### 📊 GitHub Stats 2 
 
 </p>
 
