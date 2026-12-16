@@ -88,4 +88,6 @@
 
 > "Assume **nothing.** Verify **everything.**"
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DoruSQA&show_icons=true&hide_border=true&count_private=true&rank_icon=github&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&cache_seconds=21600)
+
 ---
