@@ -81,7 +81,7 @@
 </p>
 -->
 
-### 📊 GitHub Stats 1 
+### 📊 GitHub Stats 
 
 </p>
 
@@ -90,15 +90,6 @@
   <img height="150em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52" alt="GitHub Stats"/>
   <img height="150em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52" alt="Profile Details"/>
 </p>
-
----
-
-### 📊 GitHub Stats 2
-
-  <img height="150em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52" alt="Most Used Languages"/>
-  <img height="150em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52" alt="GitHub Stats"/>
-  <img height="150em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DoruSQA&theme=github_dark&bg_color=02071d&title_color=bd3cff&text_color=c9d1d9&icon_color=10d9ff&chart_color=337cff&border_color=1b2a52" alt="Profile Details"/>
-
 
 ---
 
