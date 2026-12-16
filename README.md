@@ -72,7 +72,7 @@
 
 ---
 
-### 📊 GitHub Stats 2 
+### 📊 GitHub Stats 
 
 </p>
 <p align="center">
